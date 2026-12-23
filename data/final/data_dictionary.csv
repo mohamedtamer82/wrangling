@@ -1,0 +1,30 @@
+column,dtype,description
+match_id,object,Unique match key: league_season_homeTeamId_vs_awayTeamId
+league,object,"ENG = English Premier League (football-data.co.uk), EGY = Egyptian Premier League (Wikipedia)"
+season,object,Season label YYYY-YY
+match_date,datetime64[ns],Match date (ENG only; parsed with an explicit day-first format per season). Empty for EGY
+kickoff_utc,"datetime64[ns, UTC]",Kick-off time in UTC (UK local time converted). Only seasons 2019-20 onward have a time
+date_unknown,bool,True when the source gives no date (all EGY grid matches)
+home_team_id,object,"Standard team ID: T<TheSportsDB idTeam>, or X_<league>_<name> when the API had no match"
+home_team,object,Standard team name (TheSportsDB strTeam)
+away_team_id,object,Standard team ID of the away team
+away_team,object,Standard name of the away team
+home_goals,int64,Full-time goals of the home team (integer >= 0)
+away_goals,int64,Full-time goals of the away team
+total_goals,int64,home_goals + away_goals
+result,object,"H home win, D draw, A away win (computed from goals)"
+ht_home_goals,Int64,Half-time goals home (ENG only)
+ht_away_goals,Int64,Half-time goals away (ENG only)
+referee,object,Referee name (ENG only)
+home_stadium,object,Home team's stadium (API)
+home_founded_year,Int64,Year the home club was founded (API; 0 treated as missing)
+home_name_ar,object,"Arabic name of the home club extracted from API alternate names, normalized"
+away_stadium,object,Away team's stadium (API)
+away_founded_year,Int64,Year the away club was founded (API)
+away_name_ar,object,Arabic name of the away club
+score_footnote,bool,True when the Wikipedia score cell carried a footnote (often an awarded result)
+home_team_raw,object,Home team name exactly as written in the source
+away_team_raw,object,Away team name as in source
+source,object,football-data or wikipedia
+raw_file,object,Raw snapshot the row came from (see MANIFEST.csv)
+raw_ref,object,"Where in the raw file: CSV line number, or grid row/column for Wikipedia"

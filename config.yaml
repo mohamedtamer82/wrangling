@@ -1,0 +1,119 @@
+# =====================================================================
+# Project 15 - Football League Results & Team Dataset
+# All paths, sources, date windows, retry/timeout settings and thresholds.
+# Nothing in src/ should hard-code a value that lives here.
+# =====================================================================
+
+project:
+  name: football_league_results
+  team: team_XX            # <- put your team number here
+  personal_twist: "EPL seasons 2016-17..2023-24 + EGY seasons 2021-22..2024-25"  # <- replace with the parameter from the instructor
+
+paths:
+  raw: data/raw
+  interim: data/interim
+  rejected: data/rejected
+  final: data/final
+  reports: reports
+  figures: reports/figures
+  logs: logs/pipeline.log
+  manifest: data/raw/MANIFEST.csv
+
+http:
+  # Descriptive User-Agent with a contact email (ethics rule). CHANGE THE EMAIL.
+  user_agent: "DataWranglingCourseProject/1.0 (university course project; contact: team-email@example.com)"
+  timeout_seconds: 30
+  max_retries: 5
+  backoff_seconds: 2          # wait = backoff_seconds * 2^(attempt-1)
+  polite_delay_seconds: 1.5   # wait between requests to the same site (>= 1 s)
+
+# ---------------- Source 1: downloadable files ----------------
+football_data:
+  league_code: E0             # E0 = English Premier League
+  league_label: ENG
+  base_url: "https://www.football-data.co.uk/mmz4281/{season}/{league}.csv"
+  timezone: Europe/London     # kick-off times in the files are UK local time
+  seasons: ["1617", "1718", "1819", "1920", "2021", "2122", "2223", "2324"]
+  # Explicit date format per season (never let pandas guess day-first dates)
+  date_formats:
+    "1617": "%d/%m/%y"     # two-digit year: 13/08/16
+    "1718": "%d/%m/%Y"     # four-digit year from here on: 11/08/2017
+    "1819": "%d/%m/%Y"
+    "1920": "%d/%m/%Y"
+    "2021": "%d/%m/%Y"
+    "2122": "%d/%m/%Y"
+    "2223": "%d/%m/%Y"
+    "2324": "%d/%m/%Y"
+  # Columns we need; everything else that is not shared by all seasons is dropped and recorded
+  keep_columns: [Div, Date, Time, HomeTeam, AwayTeam, FTHG, FTAG, FTR, HTHG, HTAG, Referee]
+  # Kept even though older seasons do not have it (needed for kick-off time in UTC); missing -> NaN
+  optional_columns: [Time]
+
+# ---------------- Source 2: scraped web pages ----------------
+wikipedia:
+  league_label: EGY
+  base_url: "https://en.wikipedia.org/wiki/{season}_Egyptian_Premier_League"
+  robots_url: "https://en.wikipedia.org/robots.txt"
+  seasons: ["2021–22", "2022–23", "2023–24", "2024–25"]   # en dash, as in the page titles
+  grid_header_text: "Home \\ Away"
+
+# ---------------- Source 3: API ----------------
+thesportsdb:
+  base_url: "https://www.thesportsdb.com/api/v1/json/{key}/searchteams.php"
+  api_key: "123"              # free public test key
+  # The free key allows only a few requests per minute (HTTP 429 "too many requests" otherwise)
+  delay_seconds: 7
+  backoff_seconds: 15
+  # Country of the club per league. Cardiff City and Swansea City play in the English league but are Welsh.
+  allowed_countries:
+    ENG: [England, Wales]
+    EGY: [Egypt]
+  sport: Soccer
+
+# ---------------- Season formats (used by validation) ----------------
+# How many times each pair of teams is expected to meet in one season.
+# 2024-25 Egyptian league: the regular season was a single round robin
+# (each pair meets once) before the championship/relegation play-offs.
+rounds_expected:
+  default: 2
+  EGY_2024-25: 1
+
+# ---------------- Cleaning thresholds ----------------
+cleaning:
+  fuzzy_auto_accept: 0.88     # similarity >= this -> accepted automatically
+  fuzzy_review_min: 0.70      # between review_min and auto_accept -> accepted but flagged for review
+  founded_year_min: 1850
+  # Reviewed manual aliases: raw name -> name to send to the API search.
+  # Every entry was checked by hand (see reports/team_name_review.csv).
+  manual_aliases:
+    "Man City": "Manchester City"
+    "Man United": "Manchester United"
+    "Nott'm Forest": "Nottingham Forest"
+    "Wolves": "Wolverhampton Wanderers"
+    "Sheffield United": "Sheffield United"
+    "West Brom": "West Bromwich Albion"
+    "Newcastle": "Newcastle United"
+    "Tottenham": "Tottenham Hotspur"
+    "West Ham": "West Ham United"
+    "Leicester": "Leicester City"
+    "Leeds": "Leeds United"
+    "Norwich": "Norwich City"
+    "Cardiff": "Cardiff City"
+    "Huddersfield": "Huddersfield Town"
+    "Stoke": "Stoke City"
+    "Swansea": "Swansea City"
+    "Brighton": "Brighton and Hove Albion"
+    "Luton": "Luton Town"
+    "Ipswich": "Ipswich Town"
+    "Hull": "Hull City"
+    "Tala'ea El Gaish": "El Gaish"      # the API stores the club as "Tala'ea El Gaish" but only finds it by "El Gaish"
+
+# ---------------- Validation ----------------
+validation:
+  max_goals_per_team: 15
+
+# ---------------- Figures ----------------
+figures:
+  points_race_league: ENG
+  points_race_top_n: 5
+  dpi: 120
