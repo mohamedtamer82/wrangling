@@ -1,0 +1,27 @@
+step_no,step,column,rule,rows_affected,before_example,after_example
+1,parse_dates,Date,explicit format %d/%m/%y for season 2016-17,380,13/08/16,2016-08-13
+2,parse_dates,Date,explicit format %d/%m/%Y for season 2017-18,380,11/08/2017,2017-08-11
+3,parse_dates,Date,explicit format %d/%m/%Y for season 2018-19,380,10/08/2018,2018-08-10
+4,parse_dates,Date,explicit format %d/%m/%Y for season 2019-20,380,09/08/2019,2019-08-09
+5,parse_dates,Date,explicit format %d/%m/%Y for season 2020-21,380,12/09/2020,2020-09-12
+6,parse_dates,Date,explicit format %d/%m/%Y for season 2021-22,380,13/08/2021,2021-08-13
+7,parse_dates,Date,explicit format %d/%m/%Y for season 2022-23,380,05/08/2022,2022-08-05
+8,parse_dates,Date,explicit format %d/%m/%Y for season 2023-24,380,11/08/2023,2023-08-11
+9,kickoff_to_utc,Time,date + Time localized to Europe/London then converted to UTC,1900,09/08/2019 20:00 (UK),2019-08-09 19:00:00+00:00
+10,reject_blank_rows,HomeTeam/AwayTeam,row without teams -> rejected,0,,
+11,reject_bad_goals,FTHG/FTAG,full-time goals must be whole numbers,0,,
+12,cast_goals,FTHG/FTAG/HTHG/HTAG,text -> integer (nullable),3040,'2',2
+13,strip_spaces,Referee,remove leading/trailing spaces,1,'J Gillett ','J Gillett'
+14,grid_drop_diagonal,cell_text,diagonal cells (team vs itself) are not matches,72,row=Al Ahly col=AHL cell='—',(removed)
+15,split_score,cell_text,regex (\d+)[–-](\d+) after removing [footnotes],1071,2–0[a],"home_goals=2, away_goals=0"
+16,drop_duplicates,"league,season,home_team_raw,away_team_raw",keep first occurrence of each fixture,0,,
+17,drop_duplicates,"league,season,home_team_raw,away_team_raw",keep first occurrence of each fixture,0,,
+18,team_mapping,home/away team,exact_after_normalization,38,Al Ahly,Al Ahly
+19,team_mapping,home/away team,manual_alias_then_fuzzy,17,Brighton,Brighton and Hove Albion
+20,team_mapping,home/away team,unmatched_local_id,3,Baladiyat El Mahalla,Baladiyat El Mahalla
+21,team_mapping,home/away team,fuzzy,2,Al Ittihad,Al Ittihad Alexandria
+22,missing_tokens_to_nan,strTeamShort,"values in ['', '0', 'null', 'None', 'NULL', 'N/A'] -> NaN",20,'',NaN
+23,missing_tokens_to_nan,strTeamAlternate,"values in ['', '0', 'null', 'None', 'NULL', 'N/A'] -> NaN",1,'',NaN
+24,missing_tokens_to_nan,strStadium,"values in ['', '0', 'null', 'None', 'NULL', 'N/A'] -> NaN",1,'',NaN
+25,founded_year_range,intFormedYear,"outside [1850, this year] -> NaN",0,,
+26,extract_arabic_name,strTeamAlternate,"first Arabic part of the packed cell, normalized",20,,

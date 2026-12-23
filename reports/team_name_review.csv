@@ -1,0 +1,4 @@
+league,team_name_raw,team_id,team_name_std,matched_on,score,method,needs_review,api_raw_file
+EGY,Baladiyat El Mahalla,X_EGY_baladiyat_mahalla,Baladiyat El Mahalla,,0.0,unmatched_local_id,True,
+EGY,Eastern Company,X_EGY_eastern_company,Eastern Company,,0.0,unmatched_local_id,True,
+ENG,Nott'm Forest,X_ENG_nottingham_forest,Nott'm Forest,,0.0,unmatched_local_id,True,

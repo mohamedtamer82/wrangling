@@ -1,0 +1,61 @@
+league,team_name_raw,team_id,team_name_std,matched_on,score,method,needs_review,api_raw_file
+EGY,Al Ahly,T138995,Al Ahly,Al Ahly,1.0,exact_after_normalization,False,data/raw/thesportsdb/EGY_ahly_2026-12-16.json
+EGY,Al Ittihad,T139839,Al Ittihad Alexandria,Al Ittihad Alexandria,1.0,fuzzy,False,data/raw/thesportsdb/EGY_ittihad_alexandria_2026-12-16.json
+EGY,Al Masry,T139844,Al Masry,Al Masry,1.0,exact_after_normalization,False,data/raw/thesportsdb/EGY_masry_2026-12-16.json
+EGY,Al Mokawloon Al Arab,T139837,Al-Mokawloon al-Arab,Al-Mokawloon al-Arab,1.0,exact_after_normalization,False,data/raw/thesportsdb/EGY_mokawloon_arab_2026-12-16.json
+EGY,Aswan,T139847,Aswan SC,Aswan SC,1.0,exact_after_normalization,False,data/raw/thesportsdb/EGY_aswan_2026-12-16.json
+EGY,Baladiyat El Mahalla,X_EGY_baladiyat_mahalla,Baladiyat El Mahalla,,0.0,unmatched_local_id,True,
+EGY,Ceramica Cleopatra,T140795,Ceramica Cleopatra,Ceramica Cleopatra,1.0,exact_after_normalization,False,data/raw/thesportsdb/EGY_ceramica_cleopatra_2026-12-16.json
+EGY,ENPPI,T139841,ENPPI,ENPPI,1.0,exact_after_normalization,False,data/raw/thesportsdb/EGY_enppi_2026-12-16.json
+EGY,Eastern Company,X_EGY_eastern_company,Eastern Company,,0.0,unmatched_local_id,True,
+EGY,El Dakhleya,T147117,El Dakhleya,El Dakhleya,1.0,exact_after_normalization,False,data/raw/thesportsdb/EGY_dakhleya_2026-12-16.json
+EGY,El Gouna,T139845,El Gouna,El Gouna,1.0,exact_after_normalization,False,data/raw/thesportsdb/EGY_gouna_2026-12-16.json
+EGY,Future,T144160,Modern Sport,Future FC,1.0,exact_after_normalization,False,data/raw/thesportsdb/EGY_future_2026-12-16.json
+EGY,Ghazl El Mahalla,T140794,Ghazl El Mahalla,Ghazl El Mahalla,1.0,exact_after_normalization,False,data/raw/thesportsdb/EGY_ghazl_mahalla_2026-12-16.json
+EGY,Haras El Hodoud,T139846,Haras El Hodoud,Haras El Hodoud,1.0,exact_after_normalization,False,data/raw/thesportsdb/EGY_haras_hodoud_2026-12-16.json
+EGY,Ismaily,T139843,Ismaily,Ismaily,1.0,exact_after_normalization,False,data/raw/thesportsdb/EGY_ismaily_2026-12-16.json
+EGY,Misr Lel Makkasa,T139851,Misr Lel Makkasa,Misr Lel Makkasa,1.0,exact_after_normalization,False,data/raw/thesportsdb/EGY_misr_lel_makkasa_2026-12-16.json
+EGY,Modern Future,T144160,Modern Sport,Modern Future FC,1.0,exact_after_normalization,False,data/raw/thesportsdb/EGY_modern_future_2026-12-16.json
+EGY,Modern Sport,T144160,Modern Sport,Modern Sport,1.0,exact_after_normalization,False,data/raw/thesportsdb/EGY_modern_sport_2026-12-16.json
+EGY,National Bank,T140796,National Bank of Egypt,National Bank of Egypt,1.0,fuzzy,False,data/raw/thesportsdb/EGY_national_bank_2026-12-16.json
+EGY,National Bank of Egypt,T140796,National Bank of Egypt,National Bank of Egypt,1.0,exact_after_normalization,False,data/raw/thesportsdb/EGY_national_bank_of_egypt_2026-12-16.json
+EGY,Petrojet,T149410,Petrojet,Petrojet,1.0,exact_after_normalization,False,data/raw/thesportsdb/EGY_petrojet_2026-12-16.json
+EGY,Pharco,T144159,Pharco,Pharco,1.0,exact_after_normalization,False,data/raw/thesportsdb/EGY_pharco_2026-12-16.json
+EGY,Pyramids,T139838,Pyramids,Pyramids,1.0,exact_after_normalization,False,data/raw/thesportsdb/EGY_pyramids_2026-12-16.json
+EGY,Smouha,T139840,Smouha,Smouha,1.0,exact_after_normalization,False,data/raw/thesportsdb/EGY_smouha_2026-12-16.json
+EGY,Tala'ea El Gaish,T139848,Tala'ea El Gaish,Tala'ea El Gaish,1.0,exact_after_normalization,False,data/raw/thesportsdb/EGY_gaish_2026-12-16.json
+EGY,ZED,T139852,ZED,ZED,1.0,exact_after_normalization,False,data/raw/thesportsdb/EGY_zed_2026-12-16.json
+EGY,Zamalek,T138997,Zamalek,Zamalek,1.0,exact_after_normalization,False,data/raw/thesportsdb/EGY_zamalek_2026-12-16.json
+ENG,Arsenal,T133604,Arsenal,Arsenal,1.0,exact_after_normalization,False,data/raw/thesportsdb/ENG_arsenal_2026-12-16.json
+ENG,Aston Villa,T133601,Aston Villa,Aston Villa,1.0,exact_after_normalization,False,data/raw/thesportsdb/ENG_aston_villa_2026-12-16.json
+ENG,Bournemouth,T134301,Bournemouth,Bournemouth,1.0,exact_after_normalization,False,data/raw/thesportsdb/ENG_bournemouth_2026-12-16.json
+ENG,Brentford,T134355,Brentford,Brentford,1.0,exact_after_normalization,False,data/raw/thesportsdb/ENG_brentford_2026-12-16.json
+ENG,Brighton,T133619,Brighton and Hove Albion,Brighton and Hove Albion,1.0,manual_alias_then_fuzzy,False,data/raw/thesportsdb/ENG_brighton_and_hove_albion_2026-12-16.json
+ENG,Burnley,T133623,Burnley,Burnley,1.0,exact_after_normalization,False,data/raw/thesportsdb/ENG_burnley_2026-12-16.json
+ENG,Cardiff,T133637,Cardiff City,Cardiff City,1.0,manual_alias_then_fuzzy,False,data/raw/thesportsdb/ENG_cardiff_city_2026-12-16.json
+ENG,Chelsea,T133610,Chelsea,Chelsea,1.0,exact_after_normalization,False,data/raw/thesportsdb/ENG_chelsea_2026-12-16.json
+ENG,Crystal Palace,T133632,Crystal Palace,Crystal Palace,1.0,exact_after_normalization,False,data/raw/thesportsdb/ENG_crystal_palace_2026-12-16.json
+ENG,Everton,T133615,Everton,Everton,1.0,exact_after_normalization,False,data/raw/thesportsdb/ENG_everton_2026-12-16.json
+ENG,Fulham,T133600,Fulham,Fulham,1.0,exact_after_normalization,False,data/raw/thesportsdb/ENG_fulham_2026-12-16.json
+ENG,Huddersfield,T133932,Huddersfield Town,Huddersfield Town,1.0,manual_alias_then_fuzzy,False,data/raw/thesportsdb/ENG_huddersfield_town_2026-12-16.json
+ENG,Hull,T133617,Hull City,Hull City,1.0,manual_alias_then_fuzzy,False,data/raw/thesportsdb/ENG_hull_city_2026-12-16.json
+ENG,Leeds,T133635,Leeds United,Leeds United,1.0,manual_alias_then_fuzzy,False,data/raw/thesportsdb/ENG_leeds_united_2026-12-16.json
+ENG,Leicester,T133626,Leicester City,Leicester City,1.0,manual_alias_then_fuzzy,False,data/raw/thesportsdb/ENG_leicester_city_2026-12-16.json
+ENG,Liverpool,T133602,Liverpool,Liverpool,1.0,exact_after_normalization,False,data/raw/thesportsdb/ENG_liverpool_2026-12-16.json
+ENG,Luton,T133888,Luton Town,Luton Town,1.0,manual_alias_then_fuzzy,False,data/raw/thesportsdb/ENG_luton_town_2026-12-16.json
+ENG,Man City,T133613,Manchester City,Manchester City,1.0,manual_alias_then_fuzzy,False,data/raw/thesportsdb/ENG_manchester_city_2026-12-16.json
+ENG,Man United,T133612,Manchester United,Manchester United,1.0,manual_alias_then_fuzzy,False,data/raw/thesportsdb/ENG_manchester_united_2026-12-16.json
+ENG,Middlesbrough,T133628,Middlesbrough,Middlesbrough,1.0,exact_after_normalization,False,data/raw/thesportsdb/ENG_middlesbrough_2026-12-16.json
+ENG,Newcastle,T134777,Newcastle United,Newcastle United,1.0,manual_alias_then_fuzzy,False,data/raw/thesportsdb/ENG_newcastle_united_2026-12-16.json
+ENG,Norwich,T133608,Norwich City,Norwich City,1.0,manual_alias_then_fuzzy,False,data/raw/thesportsdb/ENG_norwich_city_2026-12-16.json
+ENG,Nott'm Forest,X_ENG_nottingham_forest,Nott'm Forest,,0.0,unmatched_local_id,True,
+ENG,Sheffield United,T133811,Sheffield United,Sheffield United,1.0,exact_after_normalization,False,data/raw/thesportsdb/ENG_sheffield_united_2026-12-16.json
+ENG,Southampton,T134778,Southampton,Southampton,1.0,exact_after_normalization,False,data/raw/thesportsdb/ENG_southampton_2026-12-16.json
+ENG,Stoke,T133609,Stoke City,Stoke City,1.0,manual_alias_then_fuzzy,False,data/raw/thesportsdb/ENG_stoke_city_2026-12-16.json
+ENG,Sunderland,T133603,Sunderland,Sunderland,1.0,exact_after_normalization,False,data/raw/thesportsdb/ENG_sunderland_2026-12-16.json
+ENG,Swansea,T133614,Swansea City,Swansea City,1.0,manual_alias_then_fuzzy,False,data/raw/thesportsdb/ENG_swansea_city_2026-12-16.json
+ENG,Tottenham,T133616,Tottenham Hotspur,Tottenham Hotspur,1.0,manual_alias_then_fuzzy,False,data/raw/thesportsdb/ENG_tottenham_hotspur_2026-12-16.json
+ENG,Watford,T133624,Watford,Watford,1.0,exact_after_normalization,False,data/raw/thesportsdb/ENG_watford_2026-12-16.json
+ENG,West Brom,T133611,West Bromwich Albion,West Bromwich Albion,1.0,manual_alias_then_fuzzy,False,data/raw/thesportsdb/ENG_west_bromwich_albion_2026-12-16.json
+ENG,West Ham,T133636,West Ham United,West Ham United,1.0,manual_alias_then_fuzzy,False,data/raw/thesportsdb/ENG_west_ham_united_2026-12-16.json
+ENG,Wolves,T133599,Wolverhampton Wanderers,Wolverhampton Wanderers,1.0,manual_alias_then_fuzzy,False,data/raw/thesportsdb/ENG_wolverhampton_wanderers_2026-12-16.json

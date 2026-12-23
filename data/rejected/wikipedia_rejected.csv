@@ -1,0 +1,154 @@
+home_name_raw,home_link,away_abbr,away_name_raw,cell_text,grid_row,grid_col,is_diagonal,season,raw_file,reject_reason
+Al Ahly,Al Ahly SC,ENP,ENPPI,,1,3,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Al Ahly,Al Ahly SC,HRS,Haras El Hodoud,,1,6,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Al Ahly,Al Ahly SC,ISM,Ismaily,,1,7,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Al Ahly,Al Ahly SC,MAS,Al Masry,,1,9,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Al Ahly,Al Ahly SC,MOD,Modern Sport,,1,10,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Al Ahly,Al Ahly SC,NBE,National Bank of Egypt,,1,11,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Al Ahly,Al Ahly SC,PHA,Pharco,,1,13,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Al Ahly,Al Ahly SC,ZED,ZED,,1,18,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Ceramica Cleopatra,Ceramica Cleopatra FC,AHL,Al Ahly,,2,1,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Ceramica Cleopatra,Ceramica Cleopatra FC,GMH,Ghazl El Mahalla,,2,4,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Ceramica Cleopatra,Ceramica Cleopatra FC,GOU,El Gouna,,2,5,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Ceramica Cleopatra,Ceramica Cleopatra FC,HRS,Haras El Hodoud,,2,6,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Ceramica Cleopatra,Ceramica Cleopatra FC,NBE,National Bank of Egypt,,2,11,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Ceramica Cleopatra,Ceramica Cleopatra FC,PYR,Pyramids,,2,14,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Ceramica Cleopatra,Ceramica Cleopatra FC,TGS,Tala'ea El Gaish,,2,16,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Ceramica Cleopatra,Ceramica Cleopatra FC,ZAM,Zamalek,,2,17,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Ceramica Cleopatra,Ceramica Cleopatra FC,ZED,ZED,,2,18,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+ENPPI,ENPPI SC,CER,Ceramica Cleopatra,,3,2,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+ENPPI,ENPPI SC,GMH,Ghazl El Mahalla,,3,4,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+ENPPI,ENPPI SC,GOU,El Gouna,,3,5,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+ENPPI,ENPPI SC,HRS,Haras El Hodoud,,3,6,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+ENPPI,ENPPI SC,MAS,Al Masry,,3,9,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+ENPPI,ENPPI SC,MOD,Modern Sport,,3,10,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+ENPPI,ENPPI SC,PET,Petrojet,,3,12,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+ENPPI,ENPPI SC,PHA,Pharco,,3,13,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+ENPPI,ENPPI SC,ZED,ZED,,3,18,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Ghazl El Mahalla,Ghazl El Mahalla SC,AHL,Al Ahly,,4,1,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Ghazl El Mahalla,Ghazl El Mahalla SC,GOU,El Gouna,,4,5,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Ghazl El Mahalla,Ghazl El Mahalla SC,ISM,Ismaily,,4,7,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Ghazl El Mahalla,Ghazl El Mahalla SC,PET,Petrojet,,4,12,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Ghazl El Mahalla,Ghazl El Mahalla SC,PHA,Pharco,,4,13,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Ghazl El Mahalla,Ghazl El Mahalla SC,PYR,Pyramids,,4,14,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Ghazl El Mahalla,Ghazl El Mahalla SC,SMO,Smouha,,4,15,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Ghazl El Mahalla,Ghazl El Mahalla SC,ZED,ZED,,4,18,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+El Gouna,El Gouna FC,AHL,Al Ahly,,5,1,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+El Gouna,El Gouna FC,ITH,Al Ittihad,,5,8,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+El Gouna,El Gouna FC,MAS,Al Masry,,5,9,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+El Gouna,El Gouna FC,MOD,Modern Sport,,5,10,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+El Gouna,El Gouna FC,PET,Petrojet,,5,12,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+El Gouna,El Gouna FC,PHA,Pharco,,5,13,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+El Gouna,El Gouna FC,SMO,Smouha,,5,15,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+El Gouna,El Gouna FC,TGS,Tala'ea El Gaish,,5,16,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+El Gouna,El Gouna FC,ZAM,Zamalek,,5,17,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Haras El Hodoud,Haras El Hodoud SC,GMH,Ghazl El Mahalla,,6,4,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Haras El Hodoud,Haras El Hodoud SC,GOU,El Gouna,,6,5,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Haras El Hodoud,Haras El Hodoud SC,ISM,Ismaily,,6,7,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Haras El Hodoud,Haras El Hodoud SC,ITH,Al Ittihad,,6,8,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Haras El Hodoud,Haras El Hodoud SC,NBE,National Bank of Egypt,,6,11,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Haras El Hodoud,Haras El Hodoud SC,PET,Petrojet,,6,12,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Haras El Hodoud,Haras El Hodoud SC,PYR,Pyramids,,6,14,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Haras El Hodoud,Haras El Hodoud SC,ZAM,Zamalek,,6,17,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Haras El Hodoud,Haras El Hodoud SC,ZED,ZED,,6,18,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Ismaily,Ismaily SC,CER,Ceramica Cleopatra,,7,2,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Ismaily,Ismaily SC,ENP,ENPPI,,7,3,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Ismaily,Ismaily SC,GOU,El Gouna,,7,5,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Ismaily,Ismaily SC,ITH,Al Ittihad,,7,8,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Ismaily,Ismaily SC,MAS,Al Masry,,7,9,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Ismaily,Ismaily SC,MOD,Modern Sport,,7,10,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Ismaily,Ismaily SC,NBE,National Bank of Egypt,,7,11,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Ismaily,Ismaily SC,ZAM,Zamalek,,7,17,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Ismaily,Ismaily SC,ZED,ZED,,7,18,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Al Ittihad,Al Ittihad Alexandria Club,AHL,Al Ahly,,8,1,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Al Ittihad,Al Ittihad Alexandria Club,CER,Ceramica Cleopatra,,8,2,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Al Ittihad,Al Ittihad Alexandria Club,ENP,ENPPI,,8,3,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Al Ittihad,Al Ittihad Alexandria Club,GMH,Ghazl El Mahalla,,8,4,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Al Ittihad,Al Ittihad Alexandria Club,NBE,National Bank of Egypt,,8,11,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Al Ittihad,Al Ittihad Alexandria Club,PET,Petrojet,,8,12,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Al Ittihad,Al Ittihad Alexandria Club,PHA,Pharco,,8,13,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Al Ittihad,Al Ittihad Alexandria Club,ZAM,Zamalek,,8,17,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Al Masry,Al Masry SC,CER,Ceramica Cleopatra,,9,2,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Al Masry,Al Masry SC,GMH,Ghazl El Mahalla,,9,4,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Al Masry,Al Masry SC,HRS,Haras El Hodoud,,9,6,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Al Masry,Al Masry SC,ITH,Al Ittihad,,9,8,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Al Masry,Al Masry SC,PET,Petrojet,,9,12,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Al Masry,Al Masry SC,SMO,Smouha,,9,15,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Al Masry,Al Masry SC,TGS,Tala'ea El Gaish,,9,16,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Al Masry,Al Masry SC,ZAM,Zamalek,,9,17,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Al Masry,Al Masry SC,ZED,ZED,,9,18,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Modern Sport,Modern Sport FC,CER,Ceramica Cleopatra,,10,2,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Modern Sport,Modern Sport FC,GMH,Ghazl El Mahalla,,10,4,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Modern Sport,Modern Sport FC,HRS,Haras El Hodoud,,10,6,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Modern Sport,Modern Sport FC,ITH,Al Ittihad,,10,8,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Modern Sport,Modern Sport FC,MAS,Al Masry,,10,9,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Modern Sport,Modern Sport FC,PET,Petrojet,,10,12,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Modern Sport,Modern Sport FC,PHA,Pharco,,10,13,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Modern Sport,Modern Sport FC,SMO,Smouha,,10,15,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+National Bank of Egypt,National Bank of Egypt SC,ENP,ENPPI,,11,3,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+National Bank of Egypt,National Bank of Egypt SC,GMH,Ghazl El Mahalla,,11,4,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+National Bank of Egypt,National Bank of Egypt SC,GOU,El Gouna,,11,5,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+National Bank of Egypt,National Bank of Egypt SC,MAS,Al Masry,,11,9,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+National Bank of Egypt,National Bank of Egypt SC,MOD,Modern Sport,,11,10,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+National Bank of Egypt,National Bank of Egypt SC,PYR,Pyramids,,11,14,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+National Bank of Egypt,National Bank of Egypt SC,SMO,Smouha,,11,15,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+National Bank of Egypt,National Bank of Egypt SC,TGS,Tala'ea El Gaish,,11,16,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+National Bank of Egypt,National Bank of Egypt SC,ZAM,Zamalek,,11,17,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Petrojet,Petrojet SC,AHL,Al Ahly,,12,1,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Petrojet,Petrojet SC,CER,Ceramica Cleopatra,,12,2,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Petrojet,Petrojet SC,ISM,Ismaily,,12,7,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Petrojet,Petrojet SC,NBE,National Bank of Egypt,,12,11,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Petrojet,Petrojet SC,PYR,Pyramids,,12,14,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Petrojet,Petrojet SC,TGS,Tala'ea El Gaish,,12,16,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Petrojet,Petrojet SC,ZAM,Zamalek,,12,17,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Petrojet,Petrojet SC,ZED,ZED,,12,18,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Pharco,Pharco FC,CER,Ceramica Cleopatra,,13,2,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Pharco,Pharco FC,HRS,Haras El Hodoud,,13,6,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Pharco,Pharco FC,ISM,Ismaily,,13,7,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Pharco,Pharco FC,MAS,Al Masry,,13,9,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Pharco,Pharco FC,NBE,National Bank of Egypt,,13,11,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Pharco,Pharco FC,PET,Petrojet,,13,12,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Pharco,Pharco FC,PYR,Pyramids,,13,14,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Pharco,Pharco FC,TGS,Tala'ea El Gaish,,13,16,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Pyramids,Pyramids FC,AHL,Al Ahly,,14,1,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Pyramids,Pyramids FC,ENP,ENPPI,,14,3,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Pyramids,Pyramids FC,GOU,El Gouna,,14,5,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Pyramids,Pyramids FC,ISM,Ismaily,,14,7,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Pyramids,Pyramids FC,ITH,Al Ittihad,,14,8,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Pyramids,Pyramids FC,MAS,Al Masry,,14,9,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Pyramids,Pyramids FC,MOD,Modern Sport,,14,10,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Pyramids,Pyramids FC,SMO,Smouha,,14,15,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Pyramids,Pyramids FC,ZED,ZED,,14,18,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Smouha,Smouha SC,AHL,Al Ahly,,15,1,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Smouha,Smouha SC,CER,Ceramica Cleopatra,,15,2,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Smouha,Smouha SC,ENP,ENPPI,,15,3,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Smouha,Smouha SC,HRS,Haras El Hodoud,,15,6,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Smouha,Smouha SC,ISM,Ismaily,,15,7,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Smouha,Smouha SC,ITH,Al Ittihad,,15,8,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Smouha,Smouha SC,PET,Petrojet,,15,12,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Smouha,Smouha SC,PHA,Pharco,,15,13,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Smouha,Smouha SC,TGS,Tala'ea El Gaish,,15,16,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Tala'ea El Gaish,Tala'ea El Gaish SC,AHL,Al Ahly,,16,1,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Tala'ea El Gaish,Tala'ea El Gaish SC,ENP,ENPPI,,16,3,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Tala'ea El Gaish,Tala'ea El Gaish SC,GMH,Ghazl El Mahalla,,16,4,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Tala'ea El Gaish,Tala'ea El Gaish SC,HRS,Haras El Hodoud,,16,6,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Tala'ea El Gaish,Tala'ea El Gaish SC,ISM,Ismaily,,16,7,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Tala'ea El Gaish,Tala'ea El Gaish SC,ITH,Al Ittihad,,16,8,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Tala'ea El Gaish,Tala'ea El Gaish SC,MOD,Modern Sport,,16,10,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Tala'ea El Gaish,Tala'ea El Gaish SC,PYR,Pyramids,,16,14,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Zamalek,Zamalek SC,AHL,Al Ahly,,17,1,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Zamalek,Zamalek SC,ENP,ENPPI,,17,3,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Zamalek,Zamalek SC,GMH,Ghazl El Mahalla,,17,4,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Zamalek,Zamalek SC,MOD,Modern Sport,,17,10,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Zamalek,Zamalek SC,PHA,Pharco,,17,13,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Zamalek,Zamalek SC,PYR,Pyramids,,17,14,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Zamalek,Zamalek SC,SMO,Smouha,,17,15,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+Zamalek,Zamalek SC,TGS,Tala'ea El Gaish,,17,16,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+ZED,ZED FC,GOU,El Gouna,,18,5,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+ZED,ZED FC,ITH,Al Ittihad,,18,8,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+ZED,ZED FC,MOD,Modern Sport,,18,10,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+ZED,ZED FC,NBE,National Bank of Egypt,,18,11,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+ZED,ZED FC,PHA,Pharco,,18,13,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+ZED,ZED FC,SMO,Smouha,,18,15,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+ZED,ZED FC,TGS,Tala'ea El Gaish,,18,16,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
+ZED,ZED FC,ZAM,Zamalek,,18,17,False,2024-25,data/raw/wikipedia/EGY_2024-25_2026-12-16.html,grid_cell_empty_match_not_played
